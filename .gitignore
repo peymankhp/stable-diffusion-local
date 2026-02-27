@@ -1,44 +1,77 @@
-__pycache__
-*.ckpt
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Stable Diffusion
+models/
 *.safetensors
+*.ckpt
+*.pt
 *.pth
+outputs/
+output*.png
+test_*.png
+robot_*.png
+
+# Repositories (cloned dependencies)
+repositories/
+
+# Logs
+*.log
+logs/
+
+# OS
 .DS_Store
-/ESRGAN/*
-/SwinIR/*
-/repositories
-/venv
-/tmp
-/model.ckpt
-/models/**/*
-/GFPGANv1.3.pth
-/gfpgan/weights/*.pth
-/ui-config.json
-/outputs
-/config.json
-/log
-/webui.settings.bat
-/embeddings
-/styles.csv
-/params.txt
-/styles.csv.bak
-/webui-user.bat
-/webui-user.sh
-/interrogate
-/user.css
-/.idea
-notification.mp3
-/SwinIR
-/textual_inversion
-.vscode
-/extensions
-/test/stdout.txt
-/test/stderr.txt
-/cache.json*
-/config_states/
-/node_modules
-/package-lock.json
-/.coverage*
-/test/test_outputs
-/cache
-trace.json
-/sysinfo-????-??-??-??-??.json
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Generated images
+*.png
+*.jpg
+*.jpeg
+!screenshot.png
+
+# Docker
+.docker/
+
+# ComfyUI
+ComfyUI/
+
+# Extensions
+extensions/
+extensions-builtin/
+
+# Embeddings
+embeddings/
+
+# Configs (keep structure but not user configs)
+config.json
+ui-config.json
+
+# HTML/JS (keep only custom)
+html/
+javascript/
+localizations/
+
+# Test outputs
+test_image.png
+robot_reading.png
