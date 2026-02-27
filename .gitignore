@@ -13,10 +13,12 @@ build/
 
 # Stable Diffusion
 models/
+sd15/
 *.safetensors
 *.ckpt
 *.pt
 *.pth
+*.bin
 outputs/
 output*.png
 test_*.png

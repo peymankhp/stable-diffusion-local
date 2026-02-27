@@ -3,6 +3,7 @@
 # Uncomment and change the variables below to your need:#
 #########################################################
 
+
 # Install directory without trailing slash
 #install_dir="/home/$(whoami)"
 
@@ -44,5 +45,9 @@
 
 # Uncomment to disable TCMalloc
 #export NO_TCMALLOC="True"
+
+# Commandline arguments for webui.py, for example: export COMMANDLINE_ARGS="--medvram --opt-split-a$
+#export COMMANDLINE_ARGS=""
+export COMMANDLINE_ARGS="--skip-torch-cuda-test --use-cpu all --no-half --precision full"
 
 ###########################################
