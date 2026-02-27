@@ -47,7 +47,9 @@ def load_model():
         pipe = StableDiffusionPipeline.from_single_file(
             "models/Stable-diffusion/v1-5-pruned-emaonly.safetensors",
             torch_dtype=torch.float32,
-            use_safetensors=True
+            use_safetensors=True,
+            safety_checker=None,  # Disable safety checker
+            requires_safety_checker=False
         )
         pipe = pipe.to("cpu")
         print("Model loaded successfully!")

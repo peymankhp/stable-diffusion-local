@@ -14,11 +14,13 @@ def generate_image(prompt, output_path="output.png", model_path="models/Stable-d
     print(f"Loading model from {model_path}...")
     print("This may take a few minutes on first run...")
     
-    # Load the pipeline
+    # Load the pipeline without safety checker
     pipe = StableDiffusionPipeline.from_single_file(
         model_path,
         torch_dtype=torch.float32,  # Use float32 for CPU
-        use_safetensors=True
+        use_safetensors=True,
+        safety_checker=None,  # Disable safety checker for unrestricted generation
+        requires_safety_checker=False
     )
     
     # Move to CPU
